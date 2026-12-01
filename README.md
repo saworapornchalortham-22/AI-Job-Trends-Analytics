@@ -1,16 +1,18 @@
 # AI Job Trends Analytics
 
-## 1. Project Overview
+## 1. บทนำ
 
 This project analyzes labor-market trends associated with Artificial Intelligence and automation. It uses Microsoft Excel outputs to summarize the dataset, describe key numerical variables, visualize distributions, and assess a Pearson correlation. โครงงานนี้จัดทำเพื่อศึกษารูปแบบของตลาดงานในยุค AI จากข้อมูลจริงในไฟล์ Excel
 
-## 2. Problem Statement
+## 2.วัตถุประสงค์
+smart object
+value Proposition
 
 Artificial Intelligence (AI) and automation are playing an increasingly important role in the labor market, potentially changing work arrangements, workforce demand, and the risk that certain occupations may be replaced by automated systems. This project analyzes the AI Job Trends dataset to examine the characteristics and relationships among factors such as salary, required experience, job openings, remote work ratio, automation risk, and gender diversity. The findings provide an evidence-based foundation for exploratory analytics and the development and evaluation of data science models.
 
 **คำอธิบายภาษาไทย:** ปัญญาประดิษฐ์และระบบอัตโนมัติมีบทบาทเพิ่มขึ้นในตลาดแรงงาน และอาจเปลี่ยนแปลงรูปแบบการทำงาน ความต้องการแรงงาน และความเสี่ยงที่บางอาชีพจะถูกทดแทน โครงงานนี้จึงวิเคราะห์ข้อมูล AI Job Trends เพื่อศึกษาลักษณะและความสัมพันธ์ของเงินเดือน ประสบการณ์ จำนวนตำแหน่งงาน สัดส่วนงานทางไกล ความเสี่ยงจากระบบอัตโนมัติ และความหลากหลายทางเพศ พร้อมใช้ผลเป็นพื้นฐานในการสร้างและประเมินแบบจำลอง Data Science
 
-## 3. Dataset
+## 3.คำถามและ สมมุติฐาน
 
 The source workbook contains **30,000 records and 13 attributes** in the `ai_job_trends_dataset` worksheet. Each row represents a job-market observation. The workbook also contains worksheets for a Power Query output, a data dictionary, graphs, correlation analysis, and descriptive statistics.
 
@@ -18,7 +20,12 @@ The source workbook contains **30,000 records and 13 attributes** in the `ai_job
 
 The dataset covers job identity and industry, current job-status direction, AI impact, salary, education and experience requirements, current and projected openings, remote-work ratio, automation risk, location, and gender diversity.
 
-## 4. Data Dictionary
+##4. แหล่งที่มาข้อมูล
+
+
+
+
+## 5.Data Dictionary
 
 | Attribute | Description | Data Type |
 |---|---|---|
@@ -36,7 +43,7 @@ The dataset covers job identity and industry, current job-status direction, AI i
 | Location | ประเทศที่ตั้งของตำแหน่งงาน | String / Nominal |
 | Gender Diversity (%) | สัดส่วนความหลากหลายทางเพศของบุคลากรในตำแหน่งงาน | Float / Ratio |
 
-## 5. Exploratory Data Analysis
+## 6.Exploratory Data Analysis (EDA)
 
 The following values were recalculated from the `ai_job_trends_dataset` worksheet and agree with the workbook's descriptive-statistics content.
 
@@ -52,25 +59,25 @@ The following values were recalculated from the `ai_job_trends_dataset` workshee
 
 Generated histograms and boxplots are stored in [`images/`](images/).
 
-## 6. Correlation Analysis
+## 7.Data cleaning process
 
 The workbook analyzes **Projected Openings (2030)** and **Gender Diversity (%)**. The Pearson correlation coefficient is **0.009539**. This is a very weak positive linear relationship, effectively close to no linear relationship in this dataset. An increase in projected openings should therefore not be interpreted as evidence of a meaningful change in gender diversity.
 
-## 7. Insights
+## 8.สรุปผลวิเคราะห์
 
 1. Remote-work availability varies across almost the entire possible range (0%–100%), so a single overall average does not represent every job observation well.
 2. Automation risk is also widely dispersed, with the middle 50% of observations ranging from 25.40% to 75.03%. This supports analyzing risk at a more detailed job or industry level in future work.
 3. Projected openings and gender diversity have a Pearson correlation of only 0.009539; the workbook provides no evidence of a meaningful linear association between these two variables.
 4. Gender diversity is centered close to 50% (mean 49.98%, median 49.89%), while individual observations still span from 20.00% to 80.00%.
 
-## 8. Tools Used
+## 9.สรุปความสัมพันธ์
 
 - Microsoft Excel
 - Power Query (represented by the `Query` worksheet in the submitted workbook)
 - Python for verification and reproducible chart generation
 - GitHub for version control and project submission
 
-## 9. Repository Structure
+## 10.บทสรุป
 
 ```text
 AI-Job-Trends-Analytics/
@@ -81,3 +88,7 @@ AI-Job-Trends-Analytics/
 └── analysis/
     └── Analytics_Summary.md          # Concise analytical results
 ```
+## Recommendation
+
+
+
